@@ -13,8 +13,8 @@ github.com/spf13/cobra v1.10.2/go.mod h1:7C1pvHqHw5A4vrJfjNwvOdzYu0Gml16OCs2GRiT
 github.com/spf13/pflag v1.0.9/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg=
 github.com/spf13/pflag v1.1.0 h1:6W6MbVUrnMb8PEhjkqwsVLY7ryuzRfFHF4mQd7L94ag=
 github.com/spf13/pflag v1.1.0/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg=
-github.com/tmunzer/mistapi-go v0.4.110 h1:y6YTe0wos1qlcgNiHHwqZUc7R7e0uQEtV2UKewMURdQ=
-github.com/tmunzer/mistapi-go v0.4.110/go.mod h1:eG4MxvzT5kPeQzhM5hjrrpcTTMylsOM4m7HgH1nmONY=
+github.com/tmunzer/mistapi-go v0.4.112 h1:7en4fQVvZ3DSGjMloz+b4+Y7poM+lIscUK42OXaizPg=
+github.com/tmunzer/mistapi-go v0.4.112/go.mod h1:eG4MxvzT5kPeQzhM5hjrrpcTTMylsOM4m7HgH1nmONY=
 go.yaml.in/yaml/v3 v3.0.4/go.mod h1:DhzuOOF2ATzADvBadXxruRBLzYTpT36CKvDb3+aBEFg=
 golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
 golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
